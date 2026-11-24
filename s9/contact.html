@@ -19,6 +19,7 @@
     <meta name="author" content="Ville Heikkiniemi">
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>Centria Edu | Basics of Web Development</title>
 </head>
 
@@ -64,7 +65,7 @@
 
                 <h2>Contact Us</h2>
 
-                <form id="entry-form" action="https://httpbin.org/post" method="post">
+                <form id="entry-form">
                     <p id="form-description">* Required field</p>
                     <label for="name">Name*:</label>
                     <input type="text" id="name" name="name" minlength="2" maxlength="80" required>
@@ -112,6 +113,11 @@
                         <tr>
                             <!-- Match data-field to the input's name. Reorder headings to reorder columns. -->
                             <th scope="col" data-field="name">Name</th>
+                            <th scope="col" data-field="email">Email</th>
+                            <th scope="col" data-field="telephone">Telephone</th>
+                            <th scope="col" data-field="subject">Subject</th>
+                            <th scope="col" data-field="contactmethod">Contact Method</th>
+                            <th scope="col" data-field="message">Message</th>
                         </tr>
                     </thead>
                     <tbody id="table-rows"></tbody>
