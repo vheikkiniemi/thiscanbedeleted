@@ -1,0 +1,99 @@
+<!--
+    Centria Edu - Basics of Web Development
+
+    Original author: Ville Heikkiniemi
+    Modified by: Student Name
+    Last modified: 2026-12-01
+
+    Based on the original course template.
+
+    https://vheikkiniemi.github.io/thiscanbedeleted/s10/
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ville Heikkiniemi">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Centria Edu | Basics of Web Development</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    centria <span>edu</span>
+                </div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contacts.html" aria-current="page">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <span class="label">Basics of Web Development</span>
+
+                    <h1>
+                        Learn how the web works.
+                    </h1>
+
+                    <p>
+                        Below is all added contact requests.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="topics" id="contact">
+            <div class="container">
+                <table>
+                    <caption>Added items</caption>
+                    <thead>
+                        <tr>
+                            <!-- Match data-field to the input's name. Reorder headings to reorder columns. -->
+                            <th scope="col" data-field="name">Name</th>
+                            <th scope="col" data-field="email">Email</th>
+                            <th scope="col" data-field="telephone">Telephone</th>
+                            <th scope="col" data-field="subject">Subject</th>
+                            <th scope="col" data-field="contactmethod">Contact Method</th>
+                            <th scope="col" data-field="message">Message</th>
+                            <th scope="col" data-field="submittedAt">Submitted at (UTC)</th>
+                            <th scope="col" data-field="source">Source</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-rows"></tbody>
+                </table>
+                <div class="button-row">
+                    <button type="button" id="clear-table">Clear Table</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Centria Edu</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
