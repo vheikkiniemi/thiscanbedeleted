@@ -28,6 +28,14 @@ body {
     background-color: var(--light);
     color: var(--dark);
     line-height: 1.6;
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
 }
 
 header {
